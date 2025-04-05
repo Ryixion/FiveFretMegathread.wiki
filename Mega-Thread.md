@@ -18,20 +18,21 @@ Clones:
 * [Clone Hero](https://clonehero.net):
 * [YARG](https://yarg.in) 
 
-Deluxe Projects:
+QoL Mods:
 * [GH2DX ](https://gh2dx.milohax.org)
 * [GH3DX ](https://github.com/nsneverhax/guitar-hero-3-deluxe#readme)
 * [RB2DX ](https://rb2dx.milohax.org)
 * [RB3DX ](https://rb3dx.milohax.org)
 * [RB4DX](https://github.com/hmxmilohax/Rock-Band-4-Deluxe#readme) 
 * [AmplitudeDX](https://github.com/hmxmilohax/Amplitude-2016-Deluxe#readme) 
+* [GHWTDE](https://ghwt.de/)
 
 Custom Songs / DLC:
 * [Encore ](https://www.enchor.us/)
 * [Rhythmverse ](https://rhythmverse.co/)
 * [Clone Hero Spreadsheet](https://docs.google.com/spreadsheets/d/13B823ukxdVMocowo1s5XnT3tzciOfruhUVePENKc01o/edit?gid=1870223413#gid=1870223413) 
 
-RomHacks / Mods:
+RomHacks:
 * [Guitar Hero A7X](https://github.com/Ryixu/GuitarHeroA7X/releases)
 * [Permadeath](https://github.com/FregRB/NS-GH-Permadeath/releases)
 * [JRABES](https://drive.google.com/drive/folders/1MZ8dCnnS6nNw31tOaPJl2RwSfM5XzTAK)
