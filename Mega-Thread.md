@@ -12,7 +12,7 @@ Discords:
 * Moonscraper: https://discord.gg/bwEr72Ghba
 
 All game preserves:
-* bit.ly/ArbysHasTheMeats
+* https://bit.ly/ArbysHasTheMeats
 
 Clones:
 * Clone Hero: https://clonehero.net
