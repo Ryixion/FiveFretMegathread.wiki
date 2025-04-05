@@ -1,12 +1,12 @@
 Discords:
-* YARG: discord.com/invite/sqpu4R552r
+* YARG: https://discord.com/invite/sqpu4R552r
 * YARG Customs: https://discord.gg/ksAbkQDJ7H
-* Clone Hero: discord.com/invite/Hsn4Cgu
+* Clone Hero: https://discord.com/invite/Hsn4Cgu
 * MiloHax: https://discord.gg/milohax
 * NeverHax: https://discord.gg/bacw7K6jhh
-* Acai: discord.gg/acai
-* JasonParadise: discord.com/invite/jasonparadise
-* GHWTDE: discord.gg/ghwtde
+* Acai: https://discord.gg/acai
+* JasonParadise: https://discord.com/invite/jasonparadise
+* GHWTDE: https://discord.gg/ghwtde
 * CRKD: https://discord.gg/ksAbkQDJ7H
 * Chorus: https://discord.gg/QwvMTbpTgc
 * Moonscraper: https://discord.gg/bwEr72Ghba
@@ -15,8 +15,8 @@ All game preserves:
 * bit.ly/ArbysHasTheMeats
 
 Clones:
-* Clone Hero: clonehero.net
-* YARG: yarg.in
+* Clone Hero: https://clonehero.net
+* YARG: https://yarg.in
 
 Deluxe Projects:
 * GH2DX: gh2dx.milohax.org
