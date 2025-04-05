@@ -15,7 +15,7 @@ All game preserves:
 * [ArbysHasTheMeats](https://drive.google.com/drive/folders/1Qwatkm31zYjssPR9ey9CwauWSk7uQVJq)
 
 Clones:
-* [Clone Hero](https://clonehero.net):
+* [Clone Hero](https://clonehero.net)
 * [YARG](https://yarg.in) 
 
 QoL Mods:
