@@ -1,0 +1,35 @@
+Discords:
+* YARG: discord.com/invite/sqpu4R552r
+* YARG Customs: https://discord.gg/ksAbkQDJ7H
+* Clone Hero: discord.com/invite/Hsn4Cgu
+* MiloHax: https://discord.gg/milohax
+* NeverHax: https://discord.gg/bacw7K6jhh
+* Acai: discord.gg/acai
+* JasonParadise: discord.com/invite/jasonparadise
+* GHWTDE: discord.gg/ghwtde
+* CRKD: https://discord.gg/ksAbkQDJ7H
+* Chorus: https://discord.gg/QwvMTbpTgc
+* Moonscraper: https://discord.gg/bwEr72Ghba
+
+All game preserves:
+* bit.ly/ArbysHasTheMeats
+
+Clones:
+* Clone Hero: clonehero.net
+* YARG: yarg.in
+
+Deluxe Projects:
+* GH2DX: gh2dx.milohax.org
+* GH3DX: github.com/nsneverhax/guitar-hero-3-deluxe#readme
+* RB2DX: rb2dx.milohax.org
+* RB3DX: rb3dx.milohax.org
+* RB4DX: github.com/hmxmilohax/Rock-Band-4-Deluxe#readme
+* AmplitudeDX: https://github.com/hmxmilohax/Amplitude-2016-Deluxe#readme
+
+Custom Songs / DLC:
+* Encore: https://www.enchor.us/
+* Rhythmverse: https://rhythmverse.co/
+* Clone Hero Spreadsheet: https://docs.google.com/spreadsheets/d/13B823ukxdVMocowo1s5XnT3tzciOfruhUVePENKc01o/edit?gid=1870223413#gid=1870223413
+
+RomHacks / Mods:
+* Guitar Hero A7X: https://github.com/Ryixu/GuitarHeroA7X/releases
