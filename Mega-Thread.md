@@ -1,35 +1,35 @@
 Discords:
-* YARG: https://discord.com/invite/sqpu4R552r
-* YARG Customs: https://discord.gg/ksAbkQDJ7H
-* Clone Hero: https://discord.com/invite/Hsn4Cgu
-* MiloHax: https://discord.gg/milohax
-* NeverHax: https://discord.gg/bacw7K6jhh
-* Acai: https://discord.gg/acai
-* JasonParadise: https://discord.com/invite/jasonparadise
-* GHWTDE: https://discord.gg/ghwtde
-* CRKD: https://discord.gg/ksAbkQDJ7H
-* Chorus: https://discord.gg/QwvMTbpTgc
-* Moonscraper: https://discord.gg/bwEr72Ghba
+* [YARG](https://discord.com/invite/sqpu4R552r)
+* [YARG Customs](https://discord.gg/ksAbkQDJ7H) 
+* [Clone Hero](https://discord.com/invite/Hsn4Cgu) 
+* [MiloHax](https://discord.gg/milohax) 
+* [NeverHax](https://discord.gg/bacw7K6jhh) 
+* [Acai](https://discord.gg/acai) 
+* [JasonParadise](https://discord.com/invite/jasonparadise) 
+* [GHWTDE](https://discord.gg/ghwtde) 
+* [CRKD](https://discord.gg/ksAbkQDJ7H) 
+* [Chorus](https://discord.gg/QwvMTbpTgc) 
+* [Moonscraper](https://discord.gg/bwEr72Ghba) 
 
 All game preserves:
-* https://bit.ly/ArbysHasTheMeats
+* [ArbysHasTheMeats](https://drive.google.com/drive/folders/1Qwatkm31zYjssPR9ey9CwauWSk7uQVJq)
 
 Clones:
-* Clone Hero: https://clonehero.net
-* YARG: https://yarg.in
+* [Clone Hero](https://clonehero.net):
+* [YARG](https://yarg.in) 
 
 Deluxe Projects:
-* GH2DX: gh2dx.milohax.org
-* GH3DX: github.com/nsneverhax/guitar-hero-3-deluxe#readme
-* RB2DX: rb2dx.milohax.org
-* RB3DX: rb3dx.milohax.org
-* RB4DX: github.com/hmxmilohax/Rock-Band-4-Deluxe#readme
-* AmplitudeDX: https://github.com/hmxmilohax/Amplitude-2016-Deluxe#readme
+* [GH2DX ](https://gh2dx.milohax.org)
+* [GH3DX ](https://github.com/nsneverhax/guitar-hero-3-deluxe#readme)
+* [RB2DX ](https://rb2dx.milohax.org)
+* [RB3DX ](https://rb3dx.milohax.org)
+* [RB4DX](https://github.com/hmxmilohax/Rock-Band-4-Deluxe#readme) 
+* [AmplitudeDX](https://github.com/hmxmilohax/Amplitude-2016-Deluxe#readme) 
 
 Custom Songs / DLC:
-* Encore: https://www.enchor.us/
-* Rhythmverse: https://rhythmverse.co/
-* Clone Hero Spreadsheet: https://docs.google.com/spreadsheets/d/13B823ukxdVMocowo1s5XnT3tzciOfruhUVePENKc01o/edit?gid=1870223413#gid=1870223413
+* [Encore ](https://www.enchor.us/)
+* [Rhythmverse ](https://rhythmverse.co/)
+* [Clone Hero Spreadsheet](https://docs.google.com/spreadsheets/d/13B823ukxdVMocowo1s5XnT3tzciOfruhUVePENKc01o/edit?gid=1870223413#gid=1870223413) 
 
 RomHacks / Mods:
-* Guitar Hero A7X: https://github.com/Ryixu/GuitarHeroA7X/releases
+* [Guitar Hero A7X](https://github.com/Ryixu/GuitarHeroA7X/releases)
