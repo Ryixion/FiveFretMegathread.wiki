@@ -32,6 +32,7 @@ Custom Songs / DLC:
 * [Rhythmverse ](https://rhythmverse.co/)
 * [Clone Hero Spreadsheet](https://docs.google.com/spreadsheets/d/13B823ukxdVMocowo1s5XnT3tzciOfruhUVePENKc01o/edit?gid=1870223413#gid=1870223413)
 * [LaneBreakers](https://www.youtube.com/watch?v=jJLg7XB93Fg)
+* [Rock Band DLC](https://docs.google.com/spreadsheets/d/1-3lo2ASxM-3yVr_JH14F7-Lc1v2_FcS5Rv_yDCANEmk/edit?gid=0#gid=0)
 
 RomHacks:
 * [Guitar Hero A7X](https://github.com/Ryixu/GuitarHeroA7X/releases)
